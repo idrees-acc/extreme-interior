@@ -8,7 +8,9 @@
 <link rel="canonical" href="https://www.extremeinterior.in/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1">
 <meta name="theme-color" content="#f2f0ea">
+<link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Extreme Interior">
 <meta property="og:title" content="Extreme Interior — Interior designers in Mumbai">
@@ -54,7 +56,7 @@ em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.0
 .skip:focus{top:1rem}
 main{counter-reset:sheet}
 .eyebrow{counter-increment:sheet;font:500 .78rem/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:1.5rem;display:flex;gap:.9rem;align-items:center}
-.eyebrow::before{content:"Sheet " counter(sheet,decimal-leading-zero);color:var(--red);border:1px solid currentColor;padding:.15rem .45rem}
+.eyebrow::before{content:"Sheet " counter(sheet,decimal-leading-zero);white-space:nowrap;flex:none;color:var(--red);border:1px solid currentColor;padding:.15rem .45rem}
 .lede{max-width:54ch;color:var(--muted);font-size:1.125rem}
 .btn{display:inline-flex;align-items:center;gap:.75rem;min-height:52px;padding:.85rem 1.5rem;background:var(--ink);color:var(--bg);font-weight:500;text-decoration:none;border:1px solid var(--ink);box-shadow:5px 5px 0 var(--red);transition:transform .2s,box-shadow .2s}
 .btn::after{content:"→"}
@@ -66,7 +68,9 @@ section{padding-block:clamp(4.5rem,10vw,8rem) clamp(5rem,11vw,9rem);border-top:1
 .top{position:sticky;top:0;z-index:3;background:rgb(242 240 234 / .92);backdrop-filter:blur(8px);border-bottom:1px solid var(--ink)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
 .brand{font-weight:600;font-size:1.15rem;letter-spacing:-.02em;text-decoration:none;display:flex;align-items:center;gap:.6rem}
-.brand::before{content:"";width:22px;height:22px;border:1.5px solid var(--ink);border-radius:11px 11px 0 0;border-bottom-width:3px}
+.brand svg{flex:none}
+.wa-ico{flex:none}
+.btn.wa::after{content:none}
 .nav ul{display:flex;gap:2rem;list-style:none;margin:0;padding:0;font:400 .8rem var(--mono);text-transform:uppercase;letter-spacing:.06em}
 .nav a{text-decoration:none;padding:.75rem 0;display:inline-block}
 .nav a:hover{color:var(--red)}
@@ -223,7 +227,7 @@ footer a{min-height:44px;display:inline-flex;align-items:center}
       "name":"Extreme Interior",
       "url":"https://www.extremeinterior.in/",
       "image":"https://www.extremeinterior.in/media/img/og-extreme-interior.jpg",
-      "logo":"https://www.extremeinterior.in/favicon.svg",
+      "logo":"https://www.extremeinterior.in/logo.png",
       "description":"Mumbai interior design and execution studio for homes: modular kitchens, wardrobes, TV units, pooja units, false ceilings, bathrooms, wall finishes, doors and glass partitions.",
       "telephone":"+91-98676-19622",
       "email":"ammarextreme@gmail.com",
@@ -275,7 +279,7 @@ footer a{min-height:44px;display:inline-flex;align-items:center}
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="Extreme Interior, home">Extreme Interior</a>
+    <a class="brand" href="/" aria-label="Extreme Interior, home"><svg aria-hidden="true" viewBox="0 0 64 64" width="32" height="32"><rect width="64" height="64" rx="12" fill="#1c2631"/><path d="M19 48V28a13 13 0 0 1 26 0v20" fill="none" stroke="#f2f0ea" stroke-width="4"/><path d="M19 29h14M19 38.5h11M17 48h18" stroke="#f2f0ea" stroke-width="4"/><path d="M11 55h42" stroke="#e0603c" stroke-width="2.5"/><path d="M11 51.5v7M53 51.5v7" stroke="#e0603c" stroke-width="2"/></svg>Extreme Interior</a>
     <nav class="nav" aria-label="Main">
       <ul>
         <li><a href="#work">Work</a></li>
@@ -285,7 +289,7 @@ footer a{min-height:44px;display:inline-flex;align-items:center}
         <li><a href="#faq">FAQ</a></li>
       </ul>
     </nav>
-    <a class="btn" href="#contact">Book a site visit</a>
+    <a class="btn wa" href="https://wa.me/919867619622?text=Hi%20Extreme%20Interior%2C%20I%27m%20enquiring%20from%20your%20website%20%28Website%20enquiry%29.%0AI%27d%20like%20to%20book%20a%20site%20visit%20for%20my%20home.%0A%0AName%3A%0AArea%20/%20location%20in%20Mumbai%3A%0ARooms%20to%20design%3A" target="_blank" rel="noopener"><svg class="wa-ico" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 8.5c0 3.5 2.6 6.5 6.5 6.5l.8-1.6-1.9-.9-.9.9c-1.2-.4-2.1-1.3-2.5-2.5l.9-.9-.9-1.9z" fill="currentColor"/></svg>WhatsApp us</a>
   </div>
 </header>
 
@@ -298,7 +302,7 @@ footer a{min-height:44px;display:inline-flex;align-items:center}
       <h1 id="hero-title">Measured. Drawn. <em>Built.</em></h1>
       <p class="lede">Extreme Interior plans, manufactures and installs home interiors in Mumbai: modular kitchens, wardrobes, TV units, pooja units, ceilings, bathrooms and wall finishes. One team from the first measurement to the day you move in.</p>
       <div class="cta-row">
-        <a class="btn" href="#contact">Book a site visit</a>
+        <a class="btn wa" href="https://wa.me/919867619622?text=Hi%20Extreme%20Interior%2C%20I%27m%20enquiring%20from%20your%20website%20%28Website%20enquiry%29.%0AI%27d%20like%20to%20book%20a%20site%20visit%20for%20my%20home.%0A%0AName%3A%0AArea%20/%20location%20in%20Mumbai%3A%0ARooms%20to%20design%3A" target="_blank" rel="noopener"><svg class="wa-ico" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 8.5c0 3.5 2.6 6.5 6.5 6.5l.8-1.6-1.9-.9-.9.9c-1.2-.4-2.1-1.3-2.5-2.5l.9-.9-.9-1.9z" fill="currentColor"/></svg>Book a site visit on WhatsApp</a>
         <a class="link" href="#work">See finished homes</a>
       </div>
       <dl class="tblock">
@@ -458,7 +462,7 @@ footer a{min-height:44px;display:inline-flex;align-items:center}
       <p class="eyebrow">Start a project</p>
       <h2 id="contact-title">Tell us about <em>your home.</em></h2>
       <p class="lede">Send a few photos and your floor plan on WhatsApp. We'll reply with questions and a time for a site visit.</p>
-      <a class="btn" href="https://wa.me/919867619622">Message us on WhatsApp</a>
+      <a class="btn wa" href="https://wa.me/919867619622?text=Hi%20Extreme%20Interior%2C%20I%27m%20enquiring%20from%20your%20website%20%28Website%20enquiry%29.%0AI%27d%20like%20to%20book%20a%20site%20visit%20for%20my%20home.%0A%0AName%3A%0AArea%20/%20location%20in%20Mumbai%3A%0ARooms%20to%20design%3A" target="_blank" rel="noopener"><svg class="wa-ico" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 8.5c0 3.5 2.6 6.5 6.5 6.5l.8-1.6-1.9-.9-.9.9c-1.2-.4-2.1-1.3-2.5-2.5l.9-.9-.9-1.9z" fill="currentColor"/></svg>Message us on WhatsApp</a>
     </div>
     <address>
       <div><small>Call</small><a href="tel:+919867619622">+91 98676 19622</a></div>
