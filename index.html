@@ -178,7 +178,8 @@ figcaption span{font-family:var(--mono);font-size:.75rem;color:var(--red);margin
 /* videos */
 .reel{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(230px,280px);gap:1.25rem;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:1.25rem}
 .reel figure{margin:0;scroll-snap-align:start}
-.reel video{width:100%;aspect-ratio:337/600;object-fit:cover;border:1px solid var(--ink);padding:6px;background:var(--paper)}
+.reel video{width:100%;aspect-ratio:337/600;object-fit:cover;border:1px solid var(--ink);padding:6px;background:var(--paper);cursor:pointer;transition:opacity .3s}
+.reel.live figure:not(.on) video{opacity:.45}
 
 /* process: grid-bubble callouts */
 .process .wrap{display:grid;gap:3rem}
@@ -422,16 +423,16 @@ footer a{min-height:44px;display:inline-flex;align-items:center}
         <p class="eyebrow">Video walkthroughs</p>
         <h2 id="walk-title">See it <em>on site</em></h2>
       </div>
-      <p class="lede">Short clips filmed on our sites, finished rooms and work in progress. Videos load only when you press play.</p>
+      <p class="lede">Short clips filmed on our sites, finished rooms and work in progress. Hover over a clip, or scroll to it on your phone, and it plays silently.</p>
     </div>
     <div class="reel" role="region" aria-label="Video walkthroughs, scroll sideways" tabindex="0">
-      <figure class="rv"><video controls playsinline preload="none" width="337" height="600" poster="media/video/cnc-carved-main-door-backlit-poster.webp" aria-label="CNC-carved main door with backlit arc"><source src="media/video/cnc-carved-main-door-backlit.mp4" type="video/mp4"></video><figcaption><b>Main door</b> — CNC-carved sunburst with a backlit arc.</figcaption></figure>
-      <figure class="rv"><video controls playsinline preload="none" width="337" height="600" poster="media/video/marble-bathroom-glass-shower-poster.webp" aria-label="Marble bathroom with glass shower"><source src="media/video/marble-bathroom-glass-shower.mp4" type="video/mp4"></video><figcaption><b>Bathroom</b> — marble-look tiles, frameless glass shower.</figcaption></figure>
-      <figure class="rv"><video controls playsinline preload="none" width="337" height="600" poster="media/video/bedroom-upholstered-headboard-poster.webp" aria-label="Bed with upholstered channel headboard"><source src="media/video/bedroom-upholstered-headboard.mp4" type="video/mp4"></video><figcaption><b>Bedroom</b> — full-width upholstered channel headboard.</figcaption></figure>
-      <figure class="rv"><video controls playsinline preload="none" width="337" height="600" poster="media/video/bathroom-walk-in-shower-brass-fittings-poster.webp" aria-label="Walk-in shower with brushed brass fittings"><source src="media/video/bathroom-walk-in-shower-brass-fittings.mp4" type="video/mp4"></video><figcaption><b>Shower</b> — glass panel, brushed brass fittings.</figcaption></figure>
-      <figure class="rv"><video controls playsinline preload="none" width="337" height="600" poster="media/video/door-pu-polish-spray-finishing-poster.webp" aria-label="PU polish spray finishing on a carved door"><source src="media/video/door-pu-polish-spray-finishing.mp4" type="video/mp4"></video><figcaption><b>On site</b> — PU polish being sprayed on a carved door.</figcaption></figure>
-      <figure class="rv"><video controls playsinline preload="none" width="337" height="600" poster="media/video/bedroom-fluted-panel-wall-poster.webp" aria-label="Bedroom with fluted wall panel"><source src="media/video/bedroom-fluted-panel-wall.mp4" type="video/mp4"></video><figcaption><b>Bedroom</b> — fluted wall panel, wiring ready for lights.</figcaption></figure>
-      <figure class="rv"><video controls playsinline preload="none" width="337" height="600" poster="media/video/bedroom-wardrobe-walkthrough-poster.webp" aria-label="Bedroom and wardrobe walkthrough"><source src="media/video/bedroom-wardrobe-walkthrough.mp4" type="video/mp4"></video><figcaption><b>Bedroom</b> — wood-finish door and wardrobe.</figcaption></figure>
+      <figure class="rv"><video muted loop playsinline preload="none" tabindex="0" width="337" height="600" poster="media/video/cnc-carved-main-door-backlit-poster.webp" aria-label="CNC-carved main door with backlit arc"><source src="media/video/cnc-carved-main-door-backlit-loop.mp4" type="video/mp4"></video><figcaption><b>Main door</b> — CNC-carved sunburst with a backlit arc.</figcaption></figure>
+      <figure class="rv"><video muted loop playsinline preload="none" tabindex="0" width="337" height="600" poster="media/video/marble-bathroom-glass-shower-poster.webp" aria-label="Marble bathroom with glass shower"><source src="media/video/marble-bathroom-glass-shower-loop.mp4" type="video/mp4"></video><figcaption><b>Bathroom</b> — marble-look tiles, frameless glass shower.</figcaption></figure>
+      <figure class="rv"><video muted loop playsinline preload="none" tabindex="0" width="337" height="600" poster="media/video/bedroom-upholstered-headboard-poster.webp" aria-label="Bed with upholstered channel headboard"><source src="media/video/bedroom-upholstered-headboard-loop.mp4" type="video/mp4"></video><figcaption><b>Bedroom</b> — full-width upholstered channel headboard.</figcaption></figure>
+      <figure class="rv"><video muted loop playsinline preload="none" tabindex="0" width="337" height="600" poster="media/video/bathroom-walk-in-shower-brass-fittings-poster.webp" aria-label="Walk-in shower with brushed brass fittings"><source src="media/video/bathroom-walk-in-shower-brass-fittings-loop.mp4" type="video/mp4"></video><figcaption><b>Shower</b> — glass panel, brushed brass fittings.</figcaption></figure>
+      <figure class="rv"><video muted loop playsinline preload="none" tabindex="0" width="337" height="600" poster="media/video/door-pu-polish-spray-finishing-poster.webp" aria-label="PU polish spray finishing on a carved door"><source src="media/video/door-pu-polish-spray-finishing-loop.mp4" type="video/mp4"></video><figcaption><b>On site</b> — PU polish being sprayed on a carved door.</figcaption></figure>
+      <figure class="rv"><video muted loop playsinline preload="none" tabindex="0" width="337" height="600" poster="media/video/bedroom-fluted-panel-wall-poster.webp" aria-label="Bedroom with fluted wall panel"><source src="media/video/bedroom-fluted-panel-wall-loop.mp4" type="video/mp4"></video><figcaption><b>Bedroom</b> — fluted wall panel, wiring ready for lights.</figcaption></figure>
+      <figure class="rv"><video muted loop playsinline preload="none" tabindex="0" width="337" height="600" poster="media/video/bedroom-wardrobe-walkthrough-poster.webp" aria-label="Modular kitchen with patterned backsplash"><source src="media/video/bedroom-wardrobe-walkthrough-loop.mp4" type="video/mp4"></video><figcaption><b>Kitchen</b> — modular kitchen, patterned backsplash.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -501,6 +502,18 @@ footer a{min-height:44px;display:inline-flex;align-items:center}
 var b=document.querySelector(".theme"),r=document.documentElement;
 function sync(){var d=r.dataset.theme=="dark";b.setAttribute("aria-pressed",d);document.querySelector('meta[name="theme-color"]').content=d?"#12233a":"#f2f0ea"}
 b.onclick=function(){r.dataset.theme=r.dataset.theme=="dark"?"light":"dark";localStorage.setItem("theme",r.dataset.theme);sync()};sync();
+// reel: one silent looping clip at a time; hover/focus picks it on desktop, the middle one on touch
+var vids=[].slice.call(document.querySelectorAll(".reel video")),reel=document.querySelector(".reel"),
+still=matchMedia("(prefers-reduced-motion:reduce)").matches,seen=false;
+function only(a){reel.classList.toggle("live",!!a);vids.forEach(function(v){var on=v==a;v.parentNode.classList.toggle("on",on);if(on&&!still)v.play().catch(function(){});else v.pause()})}
+function mid(){if(!seen)return only(null);var r=reel.getBoundingClientRect(),c=r.left+r.width/2,best,d=1e9;
+  vids.forEach(function(v){var b=v.getBoundingClientRect(),x=Math.abs(b.left+b.width/2-c);if(x<d){d=x;best=v}});only(best)}
+if(matchMedia("(hover:hover)").matches){reel.onmouseleave=function(){only(null)};reel.addEventListener("focusout",function(e){if(!reel.contains(e.relatedTarget))only(null)})}
+else{new IntersectionObserver(function(es){seen=es[0].isIntersecting;mid()},{threshold:.5}).observe(reel);reel.addEventListener("scroll",mid,{passive:true})}
+vids.forEach(function(v){
+  v.onmouseenter=v.onfocus=function(){only(v)};
+  function t(){if(!v.parentNode.classList.contains("on")){only(v);if(still)v.play()}else if(v.paused)v.play();else v.pause()}
+  v.onclick=t;v.onkeydown=function(e){if(e.key==" "||e.key=="Enter"){e.preventDefault();t()}}});
 </script>
 </body>
 </html>
