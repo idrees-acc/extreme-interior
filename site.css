@@ -1,6 +1,6 @@
-@font-face{font-family:"Outfit";src:url(/fonts/outfit-var.woff2) format("woff2");font-weight:300 600;font-display:optional}
-@font-face{font-family:"Instrument Serif";src:url(/fonts/instrument-serif.woff2) format("woff2");font-display:optional}
-@font-face{font-family:"Instrument Serif";src:url(/fonts/instrument-serif-italic.woff2) format("woff2");font-style:italic;font-display:optional}
+@font-face{font-family:"Outfit";src:url(fonts/outfit-var.woff2) format("woff2");font-weight:300 600;font-display:optional}
+@font-face{font-family:"Instrument Serif";src:url(fonts/instrument-serif.woff2) format("woff2");font-display:optional}
+@font-face{font-family:"Instrument Serif";src:url(fonts/instrument-serif-italic.woff2) format("woff2");font-style:italic;font-display:optional}
 :root[data-theme="dark"]{
   --bg:#12233a;--paper:#172a44;--ink:#e6edf5;--muted:#a9b8ca;--line:rgb(230 237 245 / .18);--red:#ff8f6b;
   --grid-a:rgb(230 237 245 / .09);--grid-b:rgb(230 237 245 / .045);--header:rgb(18 35 58 / .92);--hover:#1c3352;--contact:#0b1728;color-scheme:dark;
