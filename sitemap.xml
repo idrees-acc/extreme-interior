@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-<url><loc>https://www.extremeinterior.in/</loc><lastmod>2026-12-12</lastmod>
+<url><loc>https://www.extremeinterior.in/</loc><lastmod>2026-12-15</lastmod>
 <image:image><image:loc>https://www.extremeinterior.in/media/img/aluminium-glass-partition-door-960.webp</image:loc></image:image>
 <image:image><image:loc>https://www.extremeinterior.in/media/img/arched-window-seat-alcove-960.webp</image:loc></image:image>
 <image:image><image:loc>https://www.extremeinterior.in/media/img/backlit-pooja-mandir-unit-960.webp</image:loc></image:image>
@@ -31,4 +31,10 @@
 <video:video><video:thumbnail_loc>https://www.extremeinterior.in/media/video/bedroom-fluted-panel-wall-poster.webp</video:thumbnail_loc><video:title>Bedroom with fluted wall panel</video:title><video:description>Bedroom with fluted wall panel, filmed on an Extreme Interior Work site.</video:description><video:content_loc>https://www.extremeinterior.in/media/video/bedroom-fluted-panel-wall-loop.mp4</video:content_loc><video:duration>4</video:duration></video:video>
 <video:video><video:thumbnail_loc>https://www.extremeinterior.in/media/video/bedroom-wardrobe-walkthrough-poster.webp</video:thumbnail_loc><video:title>Modular kitchen with patterned backsplash</video:title><video:description>Modular kitchen with patterned backsplash, filmed on an Extreme Interior Work site.</video:description><video:content_loc>https://www.extremeinterior.in/media/video/bedroom-wardrobe-walkthrough-loop.mp4</video:content_loc><video:duration>4</video:duration></video:video>
 </url>
+<url><loc>https://www.extremeinterior.in/modular-kitchen-mumbai/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://www.extremeinterior.in/wardrobe-designers-mumbai/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://www.extremeinterior.in/living-room-interior-mumbai/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://www.extremeinterior.in/bathroom-renovation-mumbai/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://www.extremeinterior.in/pooja-unit-design-mumbai/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://www.extremeinterior.in/doors-glass-partitions-mumbai/</loc><lastmod>2026-12-15</lastmod></url>
 </urlset>
